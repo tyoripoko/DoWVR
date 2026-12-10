@@ -5,6 +5,9 @@ The battlefield is drawn once per eye from the game's own 3D scene, and the game
 with two motion controllers.
 
 [日本語版はこちら](README_ja.md)
+| | |
+|---|---|
+| ![VR view of the battlefield](20261119004333_1.jpg) | ![VR view of the battlefield](20261128001239_1.jpg) |
 
 This is an unofficial fan modification. It is not affiliated with or endorsed by Relic Entertainment,
 SEGA, Games Workshop or Meta. You need to own the game on Steam.
