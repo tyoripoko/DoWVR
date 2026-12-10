@@ -1,13 +1,10 @@
-# Dawn of War VR  (unofficial VR mod, build b254)
+# Dawn of War VR  (unofficial VR mod, build b260)
 
 Play *Warhammer 40,000: Dawn of War – Definitive Edition* in stereoscopic VR.
 The battlefield is drawn once per eye from the game's own 3D scene, and the game is played
 with two motion controllers.
 
 [日本語版はこちら](README_ja.md)
-| | |
-|---|---|
-| ![VR view of the battlefield](20261119004333_1.jpg) | ![VR view of the battlefield](20261128001239_1.jpg) |
 
 This is an unofficial fan modification. It is not affiliated with or endorsed by Relic Entertainment,
 SEGA, Games Workshop or Meta. You need to own the game on Steam.
@@ -123,6 +120,10 @@ The ones worth knowing:
 | `VrHapNearM` | TactVisor reacts to explosions within this distance, metres | 45 |
 | `VrCrosshairLockOnly` | 1 = crosshair only while locked on, 0 = always | 1 |
 | `VrDragHoldMs` | Hold time before the left-hand laser starts a selection box, ms | 180 |
+| `VrSkyCap` | Cover the sky dome's apex, whose texture is wrong there because the original game never let the camera look up | 1 |
+| `VrSkyCapDeg` | How far the cover reaches from straight up, degrees | 90 |
+| `VrSkyCapFeather` | Fraction of that which stays fully opaque; the rest fades out on a smooth curve | 0.5 |
+| `VrSkyCapAuto` | 1 = take the cover's colour from the sky itself, once per map | 1 |
 | `VrShotDir` | Photo-mode folder. Empty = the Steam screenshot folder, set from the launcher | |
 
 Edit it in the normal game folder. The launcher copies it into the VR copy on every VR start.
