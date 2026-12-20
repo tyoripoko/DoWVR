@@ -78,25 +78,28 @@ To stop that, **PLAY IN VR** does not run the game Steam manages. It runs a sepa
 ## Controls
 
 | Input | Action |
-|---|---|
+| --- | --- |
 | Left stick | Move the camera over the map, in the direction you are facing |
+| Left stick click | Jump back to the starting base |
 | Right stick left / right | Turn the view |
 | Right stick up / down | Raise / lower the camera (it stops at the ground) |
+| Right stick click | Reset the view angle |
 | One grip held, move the hand | Turn the world around the pivot |
 | Both grips held, hands apart / together | Zoom |
-| Right-hand laser + **A** | Select. Hold and drag for a selection box |
-| **B** | Order (right click) |
+| Right-hand laser + A | Select. Hold and drag for a selection box |
+| B | Order (right click) |
 | Right trigger | Lock the camera onto the unit in the centre of the view; again to release. The crosshair is shown while locked |
 | Left trigger | Set rally point |
-| **X** | Reinforce |
-| **Y** | Jump to the last event |
-| **X + Y** together | Delete the selected unit or building |
-| Right grip + **A** | Next idle military unit |
-| Right grip + **B** | Next builder |
+| X | Reinforce |
+| Y | Jump to the last event |
+| X + Y together | Delete the selected unit or building |
+| Right grip + A | Next idle military unit |
+| Right grip + B | Next builder |
+| Left grip + X | Objectives screen. Press again to close |
+| Left grip + Y | Diplomacy screen. Press again to close |
+| Left grip + left stick up / right / left / down | Assign the selection to control group 1 / 2 / 3 / 4 |
+| Right grip + right stick up / right / left / down | Recall control group 1 / 2 / 3 / 4 |
 | Left menu button | Pause menu (Esc) |
-| Left stick click | Jump back to the starting base |
-| Left stick double click | Diplomacy screen. Double click again to close |
-| Right stick double click | Objectives screen. Double click again to close |
 | Both controllers pointed straight up | Photo mode. Right trigger = shutter |
 
 The minimap, command panel, counters, tooltips and in-mission subtitles are attached to the left hand.
